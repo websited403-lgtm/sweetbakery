@@ -1,0 +1,260 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+  color:#3b2a1a;
+
+  background:url("background.png") center/cover fixed no-repeat;
+}
+
+/* ================= NAVBAR ================= */
+.navbar{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:15px 60px;
+  background:rgba(255,245,220,0.9);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:1000;
+}
+
+.logo{
+  font-family:'Playfair Display', serif;
+  font-size:1.6rem;
+}
+
+.navbar a{
+  margin-left:25px;
+  text-decoration:none;
+  color:#3b2a1a;
+  font-weight:500;
+}
+
+/* ================= HERO ================= */
+.hero{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  padding-top:80px;
+}
+
+
+.hero-inner{
+  max-width:1200px;
+  margin:auto;
+  padding:0 60px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.content{
+  max-width:520px;
+  background:rgba(255,245,220,0.75);
+  padding:50px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.4);
+}
+
+.content h1{
+  font-family:'Playfair Display', serif;
+  font-size:2.6rem;
+  margin-bottom:20px;
+}
+
+.content p{
+  font-size:1.1rem;
+  margin-bottom:30px;
+}
+
+.btn{
+  display:inline-block;
+  padding:12px 30px;
+  background:#8b5e3c;
+  color:#fff;
+  text-decoration:none;
+  border-radius:4px;
+}
+
+/* CAKE IMAGE */
+.cake-wrap img{
+  width:380px;
+  filter:drop-shadow(0 25px 35px rgba(0,0,0,0.45));
+}
+
+/* ================= TIMING ================= */
+.timing{
+  padding:80px 20px;
+  text-align:center;
+  background:#f8f1e6;
+}
+
+.timing h2{
+  font-family:'Playfair Display', serif;
+  margin-bottom:10px;
+}
+
+.time{
+  font-size:1.3rem;
+  font-weight:500;
+}
+
+/* ================= CAKES ================= */
+.cakes{
+  padding:80px 60px;
+  text-align:center;
+}
+
+.cakes h2{
+  font-family:'Playfair Display', serif;
+}
+
+.cake-grid{
+  margin-top:40px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:30px;
+}
+
+.cake-card{
+  background:#fff7ec;
+  padding:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.cake-card img{
+  width:100%;
+  border-radius:10px;
+}
+
+.cake-card h3{
+  margin-top:15px;
+  font-weight:500;
+}
+
+/* ================= PRICES ================= */
+.prices{
+  padding:80px 20px;
+  background:#f3e8d8;
+  text-align:center;
+}
+
+.prices h2{
+  font-family:'Playfair Display', serif;
+}
+
+.prices ul{
+  list-style:none;
+  margin-top:30px;
+}
+
+.prices li{
+  margin:12px 0;
+  font-size:1.1rem;
+}
+
+/* ================= CONTACT ================= */
+.contact{
+  padding:80px 20px;
+  text-align:center;
+}
+
+.contact h2{
+  font-family:'Playfair Display', serif;
+  margin-bottom:20px;
+}
+
+.contact p{
+  margin:10px 0;
+}
+
+/* ================= FOOTER ================= */
+.footer{
+  padding:20px;
+  text-align:center;
+  background:#e7dccb;
+  font-size:0.9rem;
+}
+/* FRONT PAGE PRICE LIST */
+.price-box{
+  margin-top:30px;
+  padding:25px;
+  background:rgba(255,245,220,0.85);
+  border-left:6px solid #8b5e3c;
+}
+
+.price-box h3{
+  font-family:'Playfair Display', serif;
+  margin-bottom:15px;
+  font-size:1.4rem;
+}
+
+.price-box ul{
+  list-style:disc;
+  padding-left:20px;
+}
+
+.price-box li{
+  margin:10px 0;
+  font-size:1.05rem;
+  display:flex;
+  justify-content:space-between;
+}
+
+.price-box span{
+  font-weight:500;
+}
+/* HERO LAYOUT */
+.hero-inner{
+  max-width:1300px;
+  margin:auto;
+  padding:0 60px;
+  display:grid;
+  grid-template-columns:1.2fr 0.9fr 1fr;
+  align-items:center;
+  gap:40px;
+}
+
+/* PRICE LIST BOX */
+.price-box{
+  background:rgba(255,245,220,0.9);
+  padding:35px 30px;
+  border-left:6px solid #8b5e3c;
+  box-shadow:0 20px 40px rgba(0,0,0,0.35);
+}
+
+.price-box h2{
+  font-family:'Playfair Display', serif;
+  text-align:center;
+  margin-bottom:25px;
+  font-size:1.8rem;
+}
+
+/* EACH PRICE ROW */
+.price-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:10px 0;
+  border-bottom:1px solid rgba(0,0,0,0.15);
+  font-size:1.05rem;
+}
+
+.price-row:last-child{
+  border-bottom:none;
+}
+
+.price-row span{
+  font-weight:500;
+}
+
+.price-row b{
+  font-weight:700;
+  white-space:nowrap;
+}
+
